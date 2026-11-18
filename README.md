@@ -1,11 +1,11 @@
-# KuYing iOS SDK
+# Taku (KuYing) - iOS Smartdigimkt ADX SDK
 
-The KuYing iOS SDK, distributed via Swift Package Manager.
+The Taku (KuYing) Smartdigimkt ADX SDK for iOS, distributed via Swift Package Manager.
 
 ## Requirements
 
 - iOS 10.0+
-- Xcode 15.0+
+- Xcode 16.0+
 
 ## Installation
 
@@ -16,9 +16,8 @@ The KuYing iOS SDK, distributed via Swift Package Manager.
    ```
    https://github.com/kuying-ads/kuyingSDK_Spm.git
    ```
-3. Select **Exact Version** and enter the version you want (for example, `6.0.1`).
+3. Select **Exact Version** and enter the target version (e.g. `6.5.91`).
 4. Add the `SmartdigimktCNSDK` product to your app target.
-5. In your target’s **Build Settings**, add `-ObjC` to **Other Linker Flags**.
 
 ### Package.swift
 
@@ -26,11 +25,11 @@ The KuYing iOS SDK, distributed via Swift Package Manager.
 dependencies: [
     .package(
         url: "https://github.com/kuying-ads/kuyingSDK_Spm.git",
-        exact: "6.0.1"
+        exact: "6.5.91"
     )
 ]
 ```
 
-## Documentation
+## More information
 
 - [Taku (KuYing) iOS Integration Guide](https://help.takuad.com/docs/kuying-ios)
