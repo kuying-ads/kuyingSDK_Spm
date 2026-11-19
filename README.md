@@ -1,6 +1,6 @@
-# Taku (KuYing) - iOS Smartdigimkt ADX SDK
+# KuYing - iOS Smartdigimkt ADX SDK
 
-The Taku (KuYing) Smartdigimkt ADX SDK for iOS, distributed via Swift Package Manager.
+The KuYing Smartdigimkt ADX SDK for iOS, distributed via Swift Package Manager.
 
 ## Requirements
 
@@ -29,7 +29,3 @@ dependencies: [
     )
 ]
 ```
-
-## More information
-
-- [Taku (KuYing) iOS Integration Guide](https://help.takuad.com/docs/kuying-ios)
