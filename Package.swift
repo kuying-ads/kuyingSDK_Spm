@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SmartdigimktSDK",
-            url: "https://sz-kuying-sdk.oss-accelerate.aliyuncs.com/pkgs/SDK/iOS_v2/cn/v6.5.91/KuYingSDK_20261118T102944Z.zip",
-            checksum: "af1ca66cdd240cba46979cbcdf60bb3d5faa1ceb65375ed7963184febf8b243b"
+            url: "https://sz-kuying-sdk.oss-accelerate.aliyuncs.com/pkgs/SDK/iOS_v2/cn/v6.5.95/KuYingSDK_20261214T075115Z.zip",
+            checksum: "6803f2234967564c02be8abb71ea27827e5fb924c0fe1cac25736edc2ef0f567"
         )
     ]
 )
